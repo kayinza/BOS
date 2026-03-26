@@ -51,9 +51,70 @@ docker-compose up -d
 # Build and run with Docker Compose
 docker-compose up -d
 
-# Access the application
-# Visit http://localhost:8080 or your configured port
+# Check the status of containers
+docker-compose ps
+
+# View logs
+docker-compose logs -f
+
+# Stop the containers
+docker-compose down
 ```
+
+## 🎯 Quick Start Guide
+
+### Starting the Application
+
+1. **Clone and setup:**
+   ```bash
+   git clone https://github.com/bos-com/BOS.git
+   cd BOS
+   ```
+
+2. **Start with Docker:**
+   ```bash
+   docker-compose up -d
+   ```
+
+3. **Access the OS:**
+   - Open your browser and navigate to: `http://localhost:8080`
+   - For development: `http://localhost:3000` (if using npm start)
+
+### First-Time Setup
+
+After starting the application:
+1. Create your administrator account
+2. Configure your personal workspace
+3. Explore available applications in the app drawer
+4. Set up cloud storage integration (optional)
+
+### Common Commands
+
+```bash
+# Development mode
+npm run dev  # Start frontend in development mode
+
+# Build for production
+npm run build
+
+# Run backend
+python main.py
+
+# View all services
+docker-compose ps
+
+# Restart services
+docker-compose restart
+
+# Clean up
+docker-compose down -v  # Remove volumes too
+```
+
+### Troubleshooting
+
+- **Port already in use:** Check if another service is using port 8080
+- **Database connection issues:** Ensure Docker is running properly
+- **Permission errors:** Check file permissions on mounted volumes
 
 ## 🤝 Contributing
 
